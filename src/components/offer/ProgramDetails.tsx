@@ -25,14 +25,7 @@ export function ProgramDetails({ className = "" }: { className?: string }) {
         acompañarte paso a paso hasta ver resultados.
       </p>
 
-      {/* Vista del plan de formación (módulos + bonos + certificado) */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src="/programa-formacion.png"
-        alt="Plan de Formación Iglesia Digital — Curso en video de 4 módulos, con bonos y certificado"
-        className="mt-5 w-full rounded-xl border border-line2"
-        loading="lazy"
-      />
+      {/* Imagen del plan quitada el 27-nov-2026: decía «16 semanas». Volver a ponerla con una versión que diga «4 módulos». */}
 
       <div className="mt-5 text-[11.5px] font-semibold uppercase tracking-[0.14em] text-accent">
         Todo lo que incluye

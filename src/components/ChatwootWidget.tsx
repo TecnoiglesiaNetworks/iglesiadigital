@@ -34,9 +34,10 @@ export function ChatwootWidget() {
 }
 
 // Para el layout global: muestra el chat en todo el sitio público, EXCEPTO en
-// el panel /admin y en /diagnostico (ahí se controla aparte, solo en resultados).
+// el panel /admin, el diagnóstico y la oferta: en el funnel de compra el bot
+// contestaba cosas que no venían al caso y distraía justo antes de pagar.
 export function ChatwootSiteWidget() {
   const pathname = usePathname();
-  if (pathname?.startsWith("/admin") || pathname?.startsWith("/diagnostico")) return null;
+  if (pathname?.startsWith("/admin") || pathname?.startsWith("/diagnostico") || pathname?.startsWith("/oferta")) return null;
   return <ChatwootWidget />;
 }
