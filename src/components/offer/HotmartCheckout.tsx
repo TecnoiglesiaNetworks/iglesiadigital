@@ -1,4 +1,4 @@
-import { HOTMART_CHECKOUT_URL, OFFER_PRICE_DISPLAY, BOOKING_URL } from "./config";
+import { HOTMART_CHECKOUT_URL, OFFER_PRICE_DISPLAY } from "./config";
 
 /* CTA que lleva al checkout de Hotmart a pantalla completa (checkoutMode=10).
    Preferimos el redirect en lugar de un iframe embebido porque el checkout
@@ -25,9 +25,6 @@ export function HotmartCheckout({
       <p className="mt-3 text-[12px] text-white/70">
         Pago seguro con Hotmart · Tarjeta de crédito/débito, PayPal y más.
       </p>
-      <a href={BOOKING_URL} target="_blank" rel="noopener" className="mt-4 inline-block text-[14px] font-semibold text-white underline underline-offset-4 hover:text-accent-soft">
-        ¿Prefieres platicarlo antes? Agenda una asesoría gratuita de 20 min
-      </a>
     </div>
   );
 }
