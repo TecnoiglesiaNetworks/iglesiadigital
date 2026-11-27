@@ -123,7 +123,7 @@ Gracias por tomarte el tiempo de hacer el diagnóstico digital de **{iglesia}**.
 Tu resultado te mostró en qué nivel estás y dónde están tus mayores oportunidades. Pero un diagnóstico, por sí solo, no transforma nada. Lo que transforma es un **plan claro y alguien que te acompañe a ejecutarlo**.
 Para eso existe el **Programa Iglesia Digital**: un curso en video de **4 módulos que avanzas a tu ritmo**, con **sesiones en vivo por Zoom cada 15 días** donde resolvemos tus dudas y revisamos tu avance, y **acceso por 1 año**. No es un curso que compras y abandonas: es acompañamiento real hasta ver resultados.
 Y algo que quiero que sepas desde hoy: dentro del programa te enseñamos a activar el **Google Ad Grant**, un beneficio de **$10,000 USD mensuales en publicidad gratuita** que Google le da a las iglesias que califican.
-La inversión es de **$49 USD + IVA**, en un **solo pago** (no es mensualidad). En México son $1,182 MXN con IVA incluido; en otros países se cobra el equivalente en tu moneda.
+La inversión es de **$1,182 MXN con IVA incluido** (equivale a $49 USD + IVA), en un **solo pago** (no es mensualidad). Fuera de México se cobra el equivalente en tu moneda.
 [OFERTA:Inscribirme (un solo pago) →]
 ¿Prefieres platicarlo antes? Agenda una asesoría gratuita de 20 minutos y vemos juntos el caso de tu iglesia.
 [ZOOM:Agendar mi asesoría gratuita]`,
@@ -140,7 +140,7 @@ Si algo de esto te resuena, quiero que sepas dos cosas: **no es tu culpa** —na
 El Programa Iglesia Digital nació justo para romper ese ciclo. Avanzas a tu ritmo con los videos, y cada 15 días nos vemos en vivo por Zoom para que avances de verdad, con pasos concretos y herramientas listas para usar.
 Antes de decidir, me encantaría conocerte y escuchar el caso de **{iglesia}** en una asesoría corta por Zoom, gratis y sin compromiso. En 20 minutos te digo con honestidad si esto es para tu iglesia o no.
 [ZOOM:Agendar mi asesoría gratuita]
-Y si ya quieres avanzar, aquí te inscribes ($49 USD + IVA, un solo pago):
+Y si ya quieres avanzar, aquí te inscribes ($1,182 MXN con IVA, un solo pago):
 [OFERTA:Inscribirme (un solo pago) →]`,
   },
   // 3 · +2 días · valor / temario
@@ -153,7 +153,7 @@ Quiero que veas exactamente lo que vivirás dentro del **Programa Iglesia Digita
 **Módulo 2 — Construcción digital.** Levantas tu sitio web efectivo, configuras la Church Online Platform, ordenas tu streaming y equipo técnico, y haces un simulacro de servicio en vivo.
 **Módulo 3 — Tráfico y publicidad.** Aquí activas el **Google Ad Grant: hasta $10,000 USD al mes en anuncios gratis**, usas la herramienta de IA SmartReach Ads y construyes tu embudo para acompañar decisiones espirituales.
 **Módulo 4 — Lanzamiento y seguimiento.** Planeas y ejecutas tu semana de impacto, organizas los grupos de afirmación para el seguimiento espiritual, y cierras con tu **certificado de culminación**.
-Todo esto, con **sesiones en vivo por Zoom cada 15 días** y acceso por 1 año. La inversión: **$49 USD + IVA**, un **solo pago**.
+Todo esto, con **sesiones en vivo por Zoom cada 15 días** y acceso por 1 año. La inversión: **$1,182 MXN con IVA incluido**, un **solo pago**.
 [OFERTA:Quiero inscribirme →]
 ¿Prefieres que lo veamos juntos primero? Agenda tu asesoría gratuita de 20 minutos.
 [ZOOM:Agendar mi asesoría gratuita]`,
@@ -166,7 +166,7 @@ Todo esto, con **sesiones en vivo por Zoom cada 15 días** y acceso por 1 año. 
 Sé que suena demasiado bueno para ser verdad, así que voy directo: Google tiene un programa (el **Google Ad Grant**) que le da a las organizaciones sin fines de lucro —**incluidas las iglesias que califican**— hasta **$10,000 USD mensuales** para anunciarse en su buscador.
 Piensa en lo que eso significa para **{iglesia}**: cuando alguien en tu ciudad busque "iglesia cerca de mí", "necesito oración" o "ayuda para mi familia", tu iglesia puede aparecer ahí, día y noche, sin pagar un peso.
 El problema es que configurarlo bien es complicado, y muchas iglesias lo intentan, cometen errores y pierden el beneficio. Por eso, dentro del programa te llevamos **paso a paso** para obtenerlo y aprovecharlo (incluso con nuestra herramienta de IA, SmartReach Ads).
-Este módulo está incluido en el programa ($49 USD + IVA, un **solo pago**). Si quieres saber si tu iglesia califica, platiquémoslo en la asesoría gratuita.
+Este módulo está incluido en el programa ($1,182 MXN con IVA, un **solo pago**). Si quieres saber si tu iglesia califica, platiquémoslo en la asesoría gratuita.
 [ZOOM:Agendar mi asesoría gratuita]
 [OFERTA:Inscribirme (un solo pago) →]`,
   },
@@ -191,7 +191,7 @@ Si algo te detiene, platiquémoslo: agenda tu asesoría gratuita y lo resolvemos
 Te escribo por última vez sobre el diagnóstico de **{iglesia}**, porque no quiero que se quede solo en un resultado.
 Si sigues pensando si el Programa Iglesia Digital es para tu iglesia, te propongo algo sencillo: **20 minutos por Zoom**, gratis y sin compromiso. Me cuentas dónde está tu iglesia hoy y te digo con honestidad qué haría yo en tu lugar, aunque no entres al programa.
 [ZOOM:Agendar mi asesoría gratuita]
-Y si ya lo decidiste, aquí te inscribes: 4 módulos a tu ritmo, Zoom en vivo cada 15 días, el Google Ad Grant y tu certificado al final. $49 USD + IVA, un solo pago.
+Y si ya lo decidiste, aquí te inscribes: 4 módulos a tu ritmo, Zoom en vivo cada 15 días, el Google Ad Grant y tu certificado al final. $1,182 MXN con IVA, un solo pago.
 [OFERTA:Inscribirme ahora →]`,
   },
 ];

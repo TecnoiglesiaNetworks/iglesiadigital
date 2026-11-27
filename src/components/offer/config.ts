@@ -8,9 +8,9 @@ export const OFFER_PRICE_OLD = "497";
 export const OFFER_PRODUCT = "Programa Iglesia Digital";
 // Precio: $49 USD + IVA. Hotmart lo convierte a $1,019 MXN + IVA = $1,182.04 MXN en México.
 // Si cambias el precio en Hotmart, cámbialo también aquí y en los correos (lib/email-sequence.ts).
-export const OFFER_PRICE_DISPLAY = "$49 USD + IVA";
-export const OFFER_PRICE_NOTE = "Un solo pago, no es mensual";
-export const OFFER_PRICE_INTL = "En México son $1,182 MXN con IVA incluido. En otros países, Hotmart cobra el equivalente en tu moneda.";
+export const OFFER_PRICE_DISPLAY = "$1,182 MXN";
+export const OFFER_PRICE_NOTE = "IVA incluido · Un solo pago, no es mensual";
+export const OFFER_PRICE_INTL = "Equivale a $49 USD + IVA. Fuera de México, Hotmart cobra el equivalente en tu moneda.";
 // Asesoría gratuita de 20 min (la cita de «onboarding» es para alumnos que ya compraron).
 export const BOOKING_URL = "https://calendly.com/tecnoiglesianetwork/asesoria-iglesia-digital";
 

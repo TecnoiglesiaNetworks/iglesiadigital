@@ -20,7 +20,7 @@ export function HotmartCheckout({
         className="block w-full rounded-full bg-[#039606] px-6 py-4 text-center font-display text-[17px] font-bold leading-tight text-white shadow-[0_14px_30px_-10px_rgba(0,0,0,0.6)] transition hover:brightness-110 active:scale-[0.99]"
       >
         <span className="whitespace-nowrap">Inscribirme ahora</span>{" "}
-        <span className="whitespace-nowrap">· $49 USD</span>
+        <span className="whitespace-nowrap">· {OFFER_PRICE_DISPLAY}</span>
       </a>
       <p className="mt-3 text-[12px] text-white/70">
         Pago seguro con Hotmart · Tarjeta de crédito/débito, PayPal y más.
