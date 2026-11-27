@@ -65,7 +65,7 @@ export function reportEmail(
         ${
           offerUrl
             ? `<div style="margin-top:14px">
-        <a href="${offerUrl}" style="display:inline-block;color:#6A3DE8;font-weight:600;text-decoration:none;font-size:14px;border-bottom:1px solid #d9cffb;padding-bottom:1px">O inscríbete ya al programa ($1,182 MXN, un solo pago) →</a>
+        <a href="${offerUrl}" style="display:inline-block;color:#6A3DE8;font-weight:600;text-decoration:none;font-size:14px;border-bottom:1px solid #d9cffb;padding-bottom:1px">O inscríbete ya al programa ($49 USD + IVA, un solo pago) →</a>
       </div>`
             : ""
         }
