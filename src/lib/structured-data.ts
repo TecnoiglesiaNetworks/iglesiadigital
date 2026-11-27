@@ -56,7 +56,7 @@ export function siteGraph() {
         name: "Iglesia Digital",
         url: SITE.url,
         description:
-          "Programa de 16 semanas para pastores y líderes: aprende cómo hacer crecer tu iglesia en internet y redes sociales, activar el Google Ad Grant (hasta $10,000 USD/mes en publicidad gratuita), construir tu servicio en línea, el embudo espiritual y dar seguimiento a cada persona desde el primer clic hasta la decisión de fe.",
+          "Programa en 4 módulos para pastores y líderes: aprende cómo hacer crecer tu iglesia en internet y redes sociales, activar el Google Ad Grant (hasta $10,000 USD/mes en publicidad gratuita), construir tu servicio en línea, el embudo espiritual y dar seguimiento a cada persona desde el primer clic hasta la decisión de fe.",
         inLanguage: SITE.lang,
         provider: { "@id": ORG_ID },
         author: { "@id": PERSON_ID },

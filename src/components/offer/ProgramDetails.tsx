@@ -5,6 +5,7 @@
 const INCLUDES = [
   "Curso en video en 4 módulos, para avanzar a tu ritmo",
   "Sesiones en vivo por Zoom cada 15 días (dudas y acompañamiento)",
+  "Acceso por 1 año a todo el contenido",
   "Cómo activar el Google Ad Grant: $10,000 USD/mes en publicidad gratis",
   "Cómo hacer y/o modificar tu sitio web + Church Online Platform + streaming",
   "Embudo de conversión y publicidad (orgánica y con IA SmartReach Ads)",
@@ -18,8 +19,8 @@ export function ProgramDetails({ className = "" }: { className?: string }) {
     <div className={`rounded-[16px] border border-line2 bg-white/[0.03] p-5 sm:p-6 ${className}`}>
       <h3 className="font-display text-[20px] font-bold text-white">¿Qué es el Programa Iglesia Digital?</h3>
       <p className="mt-2 text-[14.5px] text-white/90">
-        Es un <b className="text-white">curso en video</b> que avanzas a tu ritmo,{" "}
-        <b className="text-white">semana a semana durante 16 semanas</b>, con{" "}
+        Es un <b className="text-white">curso en video de 4 módulos</b> que avanzas a tu ritmo,{" "}
+        con <b className="text-white">acceso por 1 año</b> y{" "}
         <b className="text-white">sesiones en vivo por Zoom cada 15 días</b> para resolver tus dudas y
         acompañarte paso a paso hasta ver resultados.
       </p>
@@ -28,7 +29,7 @@ export function ProgramDetails({ className = "" }: { className?: string }) {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/programa-formacion.png"
-        alt="Plan de Formación Iglesia Digital — Curso en video de 16 semanas, con bonos y certificado"
+        alt="Plan de Formación Iglesia Digital — Curso en video de 4 módulos, con bonos y certificado"
         className="mt-5 w-full rounded-xl border border-line2"
         loading="lazy"
       />

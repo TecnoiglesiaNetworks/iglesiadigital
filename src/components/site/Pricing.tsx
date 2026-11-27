@@ -4,7 +4,7 @@ import { Reveal } from "./Reveal";
 import { Button } from "@/components/ui/button";
 
 const includes = [
-  "16 semanas guiadas con acompañamiento semanal en vivo por Zoom",
+  "Curso en video de 4 módulos a tu ritmo, con Zoom en vivo cada 15 días",
   "Acceso 24/7 a la plataforma con videos, plantillas y checklists",
   "Activación del Google Ad Grant ($10,000 USD/mes)",
   "Embudo de conversión espiritual y tu servicio en línea funcionando",
@@ -18,7 +18,7 @@ export function Pricing() {
       <div className="container">
         <SectionHead
           eyebrow="El programa"
-          title="Todo lo que te llevas en 16 semanas"
+          title="Todo lo que te llevas en el programa"
           sub="Una formación completa, paso a paso, con acompañamiento real. Lo que una agencia haría por partes, aquí lo implementas tú con guía y un sistema probado."
         />
         <Reveal className="mx-auto max-w-[640px]">

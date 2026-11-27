@@ -14,7 +14,7 @@ export function ProgramSteps() {
       <div className="container">
         <SectionHead
           eyebrow="El programa Iglesia Digital"
-          title="Una formación de 16 semanas, paso a paso"
+          title="Una formación en 4 módulos, paso a paso"
           sub="No necesitas ser experto en tecnología. Si sabes prender un celular, puedes comenzar. Te llevamos de la mano con instrucciones claras, ejemplos prácticos y acompañamiento semanal en vivo."
         />
         <div className="grid grid-cols-1 gap-5 md:grid-cols-3">

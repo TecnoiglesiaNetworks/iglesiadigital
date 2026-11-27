@@ -1,19 +1,18 @@
 import type { Metadata } from "next";
 import { AuroraBackground } from "@/components/ui/animated-background";
-import { CountdownOffer } from "@/components/offer/CountdownOffer";
 import { HotmartCheckout } from "@/components/offer/HotmartCheckout";
 import { ProgramDetails } from "@/components/offer/ProgramDetails";
 import {
-  OFFER_PRICE,
-  OFFER_PRICE_OLD,
-  OFFER_CURRENCY,
   OFFER_PRODUCT,
+  OFFER_PRICE_DISPLAY,
+  OFFER_PRICE_NOTE,
+  OFFER_PRICE_INTL,
 } from "@/components/offer/config";
 
 export const metadata: Metadata = {
-  title: "Oferta de aniversario · Programa Iglesia Digital",
+  title: "Inscripción · Programa Iglesia Digital",
   description:
-    "Únete al Programa Iglesia Digital con el precio de aniversario. 16 semanas de formación, Zoom en vivo cada 15 días y el Google Ad Grant de $10,000 USD/mes.",
+    "Únete al Programa Iglesia Digital: curso en video de 4 módulos a tu ritmo, Zoom en vivo cada 15 días, acceso por 1 año y el Google Ad Grant de hasta $10,000 USD/mes.",
   robots: { index: false, follow: false },
 };
 
@@ -40,7 +39,7 @@ export default function OfertaPage({
 
             <div className="text-center">
               <div className="text-[11.5px] font-semibold uppercase tracking-[0.14em] text-accent">
-                🎉 Precio de aniversario · Solo por poco tiempo
+                Inscripción abierta
               </div>
               <h1 className="mt-2 font-display text-[clamp(24px,4vw,32px)] font-bold">
                 {OFFER_PRODUCT}
@@ -56,21 +55,13 @@ export default function OfertaPage({
 
             {/* Oferta + pago */}
             <div id="checkout" className="scroll-mt-6 rounded-[16px] border border-accent/40 bg-gradient-to-b from-accent/[0.12] to-transparent p-4 text-center sm:p-7">
-              <CountdownOffer />
-              <div className="mt-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
-                <span className="whitespace-nowrap text-[22px] font-semibold text-red-500 line-through">
-                  ${OFFER_PRICE_OLD} {OFFER_CURRENCY}
-                </span>
-                <span className="whitespace-nowrap font-display text-[clamp(34px,8vw,44px)] font-extrabold leading-none text-white">
-                  ${OFFER_PRICE} {OFFER_CURRENCY}
-                </span>
+              <div className="mt-2 whitespace-nowrap font-display text-[clamp(34px,8vw,44px)] font-extrabold leading-none text-white">
+                {OFFER_PRICE_DISPLAY}
               </div>
               <div className="mx-auto mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-good/15 px-3.5 py-1 text-[13.5px] font-bold text-white">
-                ✔ Un solo pago de ${OFFER_PRICE} {OFFER_CURRENCY} · No es mensual
+                ✔ {OFFER_PRICE_NOTE}
               </div>
-              <p className="mx-auto mt-2 max-w-[42ch] text-[14px] text-muted">
-                Precio de lanzamiento por nuestro aniversario. Por poco tiempo.
-              </p>
+              <p className="mx-auto mt-2 max-w-[42ch] text-[12.5px] text-white/60">{OFFER_PRICE_INTL}</p>
               <div className="mx-auto mt-6 max-w-[480px]">
                 <HotmartCheckout lead={lead} />
               </div>

@@ -7,10 +7,8 @@ import { computeResult, type Answers, type Result } from "./scoring";
 import { Combobox, type ComboOption } from "./Combobox";
 import { loadCountries, type CountryOpt } from "./geo";
 import { HotmartCheckout } from "@/components/offer/HotmartCheckout";
-import { CountdownOffer } from "@/components/offer/CountdownOffer";
 import { ProgramDetails } from "@/components/offer/ProgramDetails";
-import { ChatwootWidget } from "@/components/ChatwootWidget";
-import { OFFER_PRICE, OFFER_PRICE_OLD, OFFER_CURRENCY, OFFER_PRODUCT } from "@/components/offer/config";
+import { OFFER_PRODUCT, OFFER_PRICE_DISPLAY, OFFER_PRICE_NOTE, OFFER_PRICE_INTL } from "@/components/offer/config";
 import { cn } from "@/lib/utils";
 
 type Screen = "intro" | "quiz" | "gate" | "results";
@@ -317,8 +315,6 @@ export function AuditQuiz() {
 
           {screen === "results" && result && (
             <motion.div key="results" {...fade}>
-              {/* Chat de soporte solo en resultados (no durante el quiz). */}
-              <ChatwootWidget />
               <a href="/" className="mb-6 flex justify-center" aria-label="Ir al inicio">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/logos/iglesiadigital-logo.png" alt="Iglesia Digital" className="h-[47px] w-auto" />
@@ -388,25 +384,22 @@ export function AuditQuiz() {
 
                 {/* Oferta especial + pago */}
                 <div id="checkout" className="mt-9 scroll-mt-6 rounded-[16px] border border-accent/40 bg-gradient-to-b from-accent/[0.12] to-transparent p-4 text-center sm:p-7">
-                  <CountdownOffer />
                   <div className="text-[11.5px] font-semibold uppercase tracking-[0.14em] text-accent">
-                    🎉 Precio de aniversario · Solo por poco tiempo
+                    Inscripción abierta
                   </div>
                   <h3 className="mt-2 font-display text-[clamp(21px,3vw,25px)] font-bold">
                     Lleva el {OFFER_PRODUCT} hoy
                   </h3>
-                  <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
-                    <span className="whitespace-nowrap text-[22px] font-semibold text-red-500 line-through">${OFFER_PRICE_OLD} {OFFER_CURRENCY}</span>
-                    <span className="whitespace-nowrap font-display text-[clamp(34px,8vw,44px)] font-extrabold leading-none text-white">
-                      ${OFFER_PRICE} {OFFER_CURRENCY}
-                    </span>
+                  <div className="mt-4 whitespace-nowrap font-display text-[clamp(34px,8vw,44px)] font-extrabold leading-none text-white">
+                    {OFFER_PRICE_DISPLAY}
                   </div>
                   <div className="mx-auto mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-good/15 px-3.5 py-1 text-[13.5px] font-bold text-white">
-                    ✔ Un solo pago de ${OFFER_PRICE} {OFFER_CURRENCY} · No es mensual
+                    ✔ {OFFER_PRICE_NOTE}
                   </div>
                   <p className="mx-auto mt-3 max-w-[46ch] text-[14.5px] text-white/90">
-                    Incluye acceso al <b className="text-white">curso de 16 semanas</b> con <b className="text-white">Zoom en vivo cada 15 días</b>.
+                    Curso en video de <b className="text-white">4 módulos a tu ritmo</b>, con <b className="text-white">Zoom en vivo cada 15 días</b> y acceso por 1 año.
                   </p>
+                  <p className="mx-auto mt-1.5 max-w-[46ch] text-[12.5px] text-white/60">{OFFER_PRICE_INTL}</p>
                   <div className="mx-auto mt-6 max-w-[480px]">
                     <HotmartCheckout lead={{ name: lead.name, email: lead.email, church: lead.church }} />
                   </div>

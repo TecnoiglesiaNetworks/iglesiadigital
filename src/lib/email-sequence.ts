@@ -10,7 +10,7 @@ import { unsubUrl } from "./unsubscribe";
 
 // ── Configuración ─────────────────────────────────────────────────────────────
 const BASE = process.env.PUBLIC_BASE_URL || "https://iglesiadigital.net";
-const ZOOM_URL = "https://calendly.com/tecnoiglesianetwork/onboarding-curso-ede";
+const ZOOM_URL = "https://calendly.com/tecnoiglesianetwork/asesoria-iglesia-digital"; // asesoría gratuita de 20 min (no la de onboarding de alumnos)
 // Dirección física del remitente (requisito legal de correos comerciales).
 const POSTAL =
   process.env.LEAD_POSTAL_ADDRESS ||
@@ -73,9 +73,9 @@ function renderBodyHtml(text: string, l: LeadRow) {
   const lines = text.split("\n").map((x) => x.trim()).filter(Boolean);
   const parts = lines.map((line) => {
     const off = line.match(/^\[OFERTA(?::\s*(.*?))?\]$/i);
-    if (off) return button(esc(sub(off[1] || "Inscribirme por $97 →", l)), offerUrl(l));
+    if (off) return button(esc(sub(off[1] || "Inscribirme →", l)), offerUrl(l));
     const zoom = line.match(/^\[ZOOM(?::\s*(.*?))?\]$/i);
-    if (zoom) return button(esc(sub(zoom[1] || "Agendar mi llamada por Zoom", l)), ZOOM_URL, "#6A3DE8");
+    if (zoom) return button(esc(sub(zoom[1] || "Agendar mi asesoría gratuita", l)), ZOOM_URL, "#6A3DE8");
     const web = line.match(/^\[WEB(?::\s*(.*?))?\]$/i);
     if (web) return webLink(esc(sub(web[1] || "Escríbenos por el chat del sitio", l)), BASE);
     return `<p style="${pStyle}">${inline(line, l)}</p>`;
@@ -121,12 +121,12 @@ export const SEQUENCE: Step[] = [
     body: `Hola {nombre},
 Gracias por tomarte el tiempo de hacer el diagnóstico digital de **{iglesia}**. Ese solo paso ya te pone por delante de la mayoría de las iglesias, porque decidiste mirar de frente una pregunta incómoda: "¿está mi iglesia realmente presente donde hoy vive la gente?".
 Tu resultado te mostró en qué nivel estás y dónde están tus mayores oportunidades. Pero un diagnóstico, por sí solo, no transforma nada. Lo que transforma es un **plan claro y alguien que te acompañe a ejecutarlo**.
-Para eso existe el **Programa Iglesia Digital**: 16 semanas llevándote de la mano, con **sesiones en vivo por Zoom cada 15 días** donde resolvemos tus dudas y revisamos tu avance. No es un curso que compras y abandonas: es acompañamiento real hasta ver resultados.
-Y algo que quiero que sepas desde hoy: dentro del programa te enseñamos a activar el **Google Ad Grant**, un beneficio de **$10,000 USD mensuales en publicidad gratuita** que Google le da a las iglesias.
-Por nuestro **aniversario**, puedes entrar hoy por **$97 USD** en lugar de $497 — es un **solo pago** (no es una mensualidad). Pero es por muy poco tiempo.
-[OFERTA:Inscribirme por $97 (un solo pago) →]
-¿Tienes dudas? Escríbenos por el chat en nuestro sitio y con gusto te ayudamos.
-[WEB:Ir al sitio y abrir el chat]`,
+Para eso existe el **Programa Iglesia Digital**: un curso en video de **4 módulos que avanzas a tu ritmo**, con **sesiones en vivo por Zoom cada 15 días** donde resolvemos tus dudas y revisamos tu avance, y **acceso por 1 año**. No es un curso que compras y abandonas: es acompañamiento real hasta ver resultados.
+Y algo que quiero que sepas desde hoy: dentro del programa te enseñamos a activar el **Google Ad Grant**, un beneficio de **$10,000 USD mensuales en publicidad gratuita** que Google le da a las iglesias que califican.
+La inversión es de **$1,182 MXN con IVA incluido**, en un **solo pago** (no es mensualidad). Fuera de México se cobra el equivalente en tu moneda.
+[OFERTA:Inscribirme (un solo pago) →]
+¿Prefieres platicarlo antes? Agenda una asesoría gratuita de 20 minutos y vemos juntos el caso de tu iglesia.
+[ZOOM:Agendar mi asesoría gratuita]`,
   },
   // 2 · +1 día · storytelling
   {
@@ -137,64 +137,62 @@ Déjame contarte algo que veo una y otra vez.
 Un pastor con un corazón enorme. Una iglesia que ama a su gente, que predica con fuego los domingos… pero que de lunes a sábado prácticamente **desaparece del mundo digital**. Mientras tanto, su ciudad entera vive con el teléfono en la mano: buscando esperanza, respuestas, una comunidad.
 Ese pastor lo sabe. Lo siente. Intenta algo: abre una página, sube unos videos… y luego la vida de la iglesia lo absorbe todo. Sin un plan y sin acompañamiento, el esfuerzo se apaga. Y vuelve esa sensación de "sé que deberíamos hacer más, pero no sé por dónde".
 Si algo de esto te resuena, quiero que sepas dos cosas: **no es tu culpa** —nadie te enseñó esto— y **tiene solución**.
-El Programa Iglesia Digital nació justo para romper ese ciclo. Cada 15 días nos vemos en vivo por Zoom para que avances de verdad, con pasos concretos y herramientas listas para usar.
-Antes de decidir, me encantaría conocerte y escuchar el caso de **{iglesia}** en una llamada corta por Zoom, sin compromiso. En 15 minutos te digo con honestidad si esto es para tu iglesia o no.
-[ZOOM:Agendar mi llamada por Zoom]
-Y si ya quieres avanzar, aquí entras con el precio de aniversario ($97, un solo pago):
-[OFERTA:Inscribirme por $97 (un solo pago) →]`,
+El Programa Iglesia Digital nació justo para romper ese ciclo. Avanzas a tu ritmo con los videos, y cada 15 días nos vemos en vivo por Zoom para que avances de verdad, con pasos concretos y herramientas listas para usar.
+Antes de decidir, me encantaría conocerte y escuchar el caso de **{iglesia}** en una asesoría corta por Zoom, gratis y sin compromiso. En 20 minutos te digo con honestidad si esto es para tu iglesia o no.
+[ZOOM:Agendar mi asesoría gratuita]
+Y si ya quieres avanzar, aquí te inscribes ($1,182 MXN con IVA, un solo pago):
+[OFERTA:Inscribirme (un solo pago) →]`,
   },
   // 3 · +2 días · valor / temario
   {
     afterHours: 24,
-    subject: "Lo que {iglesia} hará en las próximas 16 semanas",
+    subject: "Lo que {iglesia} va a construir en Iglesia Digital",
     body: `Hola {nombre},
-Quiero que veas exactamente lo que vivirás dentro del **Programa Iglesia Digital**. No es teoría: es un camino de 4 meses, semana a semana, con plantillas, checklists y acompañamiento en vivo.
-**Mes 1 — Fundamentos y estructura.** Armas tu equipo digital (con documentos editables para definir roles), diagnosticas el estado real de tu iglesia y preparas la documentación para el Google Ad Grant.
-**Mes 2 — Construcción digital.** Levantas tu sitio web efectivo, configuras la Church Online Platform, ordenas tu streaming y equipo técnico, y haces un simulacro de servicio en vivo.
-**Mes 3 — Tráfico y publicidad.** Aquí activas el **Google Ad Grant: $10,000 USD al mes en anuncios gratis**, usas la herramienta de IA SmartReach Ads y construyes tu embudo para acompañar decisiones espirituales. Este mes, por sí solo, vale muchas veces la inversión.
-**Mes 4 — Lanzamiento y seguimiento.** Planeas y ejecutas tu semana de impacto, organizas los grupos de afirmación para el seguimiento espiritual, y cierras con tu **certificado de culminación**.
-Todo esto, con **sesiones en vivo por Zoom cada 15 días** para que nunca te quedes atorado. Por el aniversario: **$97 USD** (un **solo pago**, no mensual) en lugar de $497.
-[OFERTA:Quiero inscribirme (un solo pago de $97) →]
-¿Prefieres que lo veamos juntos primero? Agenda una llamada por Zoom o escríbenos por el chat de nuestro sitio.
-[WEB:Escríbenos por el chat del sitio]`,
+Quiero que veas exactamente lo que vivirás dentro del **Programa Iglesia Digital**. No es teoría: son 4 módulos en video que avanzas a tu ritmo, con plantillas, checklists y acompañamiento en vivo.
+**Módulo 1 — Fundamentos y estructura.** Armas tu equipo digital (con documentos editables para definir roles), diagnosticas el estado real de tu iglesia y preparas la documentación para el Google Ad Grant.
+**Módulo 2 — Construcción digital.** Levantas tu sitio web efectivo, configuras la Church Online Platform, ordenas tu streaming y equipo técnico, y haces un simulacro de servicio en vivo.
+**Módulo 3 — Tráfico y publicidad.** Aquí activas el **Google Ad Grant: hasta $10,000 USD al mes en anuncios gratis**, usas la herramienta de IA SmartReach Ads y construyes tu embudo para acompañar decisiones espirituales.
+**Módulo 4 — Lanzamiento y seguimiento.** Planeas y ejecutas tu semana de impacto, organizas los grupos de afirmación para el seguimiento espiritual, y cierras con tu **certificado de culminación**.
+Todo esto, con **sesiones en vivo por Zoom cada 15 días** y acceso por 1 año. La inversión: **$1,182 MXN con IVA**, un **solo pago**.
+[OFERTA:Quiero inscribirme →]
+¿Prefieres que lo veamos juntos primero? Agenda tu asesoría gratuita de 20 minutos.
+[ZOOM:Agendar mi asesoría gratuita]`,
   },
-  // 4 · +3 días · Google Grant + Zoom
+  // 4 · +3 días · Google Grant + asesoría
   {
     afterHours: 24,
     subject: "$10,000 USD al mes en publicidad… gratis para tu iglesia",
     body: `Hola {nombre},
-Sé que suena demasiado bueno para ser verdad, así que voy directo: Google tiene un programa (el **Google Ad Grant**) que le regala a las organizaciones sin fines de lucro —**incluidas las iglesias**— hasta **$10,000 USD mensuales** para anunciarse en su buscador.
+Sé que suena demasiado bueno para ser verdad, así que voy directo: Google tiene un programa (el **Google Ad Grant**) que le da a las organizaciones sin fines de lucro —**incluidas las iglesias que califican**— hasta **$10,000 USD mensuales** para anunciarse en su buscador.
 Piensa en lo que eso significa para **{iglesia}**: cuando alguien en tu ciudad busque "iglesia cerca de mí", "necesito oración" o "ayuda para mi familia", tu iglesia puede aparecer ahí, día y noche, sin pagar un peso.
 El problema es que configurarlo bien es complicado, y muchas iglesias lo intentan, cometen errores y pierden el beneficio. Por eso, dentro del programa te llevamos **paso a paso** para obtenerlo y aprovecharlo (incluso con nuestra herramienta de IA, SmartReach Ads).
-Solo este módulo puede transformar el alcance de tu iglesia para siempre. Y está incluido en los $97 del precio de aniversario, que es un **solo pago** (no una mensualidad).
-[ZOOM:Agendar mi llamada por Zoom]
-[OFERTA:Inscribirme por $97 (un solo pago) →]`,
+Este módulo está incluido en el programa ($1,182 MXN con IVA, un **solo pago**). Si quieres saber si tu iglesia califica, platiquémoslo en la asesoría gratuita.
+[ZOOM:Agendar mi asesoría gratuita]
+[OFERTA:Inscribirme (un solo pago) →]`,
   },
-  // 5 · +5 días · urgencia + futuro
+  // 5 · +5 días · futuro
   {
     afterHours: 48,
     subject: "⏳ Imagina {iglesia} dentro de 4 meses",
     body: `Hola {nombre},
 Cierra los ojos un segundo e imagina que estamos a cuatro meses de hoy.
-**{iglesia}** ya tiene un sitio web que sí funciona. Tus transmisiones se ven y se escuchan con excelencia. Tienes un equipo digital organizado que sabe qué hacer cada semana. Y en Google, cuando alguien en tu ciudad busca esperanza, **aparece tu iglesia** —gracias a los $10,000 USD mensuales del Ad Grant que ya activaste.
+**{iglesia}** ya tiene un sitio web que sí funciona. Tus transmisiones se ven y se escuchan con excelencia. Tienes un equipo digital organizado que sabe qué hacer cada semana. Y en Google, cuando alguien en tu ciudad busca esperanza, **aparece tu iglesia** gracias al Ad Grant.
 Nuevas familias llegando. Personas tomando decisiones. Un ministerio que por fin alcanza a quienes nunca habrían cruzado la puerta por sí solos.
-Eso no es un sueño lejano: es el resultado del camino que recorres en el Programa Iglesia Digital. Pero empieza con una decisión hoy.
-Y te escribo porque **la oferta de aniversario ($97, un solo pago, en vez de $497) está por cerrar**. No quiero que tu iglesia se quede afuera.
-[OFERTA:Asegurar mi lugar por $97 (un solo pago) →]
-Si algo te detiene, escríbenos por el chat de nuestro sitio. Lo resolvemos juntos.
-[WEB:Escríbenos por el chat del sitio]`,
+Eso no es un sueño lejano: es el resultado del camino que recorres en el Programa Iglesia Digital. Pero empieza con una decisión.
+[OFERTA:Asegurar mi lugar →]
+Si algo te detiene, platiquémoslo: agenda tu asesoría gratuita y lo resolvemos juntos.
+[ZOOM:Agendar mi asesoría gratuita]`,
   },
-  // 6 · +7 días · última llamada
+  // 6 · +7 días · invitación a platicar
   {
     afterHours: 48,
-    subject: "{nombre}, se cierra hoy",
+    subject: "{nombre}, ¿lo platicamos 20 minutos?",
     body: `Hola {nombre},
-Hoy es el último día para entrar al **Programa Iglesia Digital** con el precio de aniversario de **$97 USD** (un **solo pago**, no mensual). Mañana vuelve a $497.
-Hiciste el diagnóstico por una razón: en tu corazón hay un deseo de que **{iglesia}** crezca y alcance a más personas. Este es el acompañamiento para lograrlo —16 semanas, Zoom en vivo cada 15 días, el Google Ad Grant y tu certificación al final.
-No dejes que el precio de aniversario se te vaya.
-[OFERTA:Entrar ahora por $97 (un solo pago) →]
-¿Última duda antes de decidir? Agenda una llamada por Zoom y la vemos.
-[ZOOM:Agendar mi llamada por Zoom]`,
+Te escribo por última vez sobre el diagnóstico de **{iglesia}**, porque no quiero que se quede solo en un resultado.
+Si sigues pensando si el Programa Iglesia Digital es para tu iglesia, te propongo algo sencillo: **20 minutos por Zoom**, gratis y sin compromiso. Me cuentas dónde está tu iglesia hoy y te digo con honestidad qué haría yo en tu lugar, aunque no entres al programa.
+[ZOOM:Agendar mi asesoría gratuita]
+Y si ya lo decidiste, aquí te inscribes: 4 módulos a tu ritmo, Zoom en vivo cada 15 días, el Google Ad Grant y tu certificado al final. $1,182 MXN con IVA, un solo pago.
+[OFERTA:Inscribirme ahora →]`,
   },
 ];
 

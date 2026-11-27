@@ -6,6 +6,13 @@ export const OFFER_CURRENCY = process.env.NEXT_PUBLIC_PAYPAL_CURRENCY || "USD";
 export const OFFER_PRICE = "49";
 export const OFFER_PRICE_OLD = "497";
 export const OFFER_PRODUCT = "Programa Iglesia Digital";
+// Lo que el comprador ve en el checkout de Hotmart (México): $1,019 + IVA = $1,182.04 MXN.
+// Si cambias el precio en Hotmart, cámbialo también aquí y en los correos (lib/email-sequence.ts).
+export const OFFER_PRICE_DISPLAY = "$1,182 MXN";
+export const OFFER_PRICE_NOTE = "IVA incluido · Un solo pago, no es mensual";
+export const OFFER_PRICE_INTL = "Fuera de México, Hotmart cobra el equivalente en tu moneda.";
+// Asesoría gratuita de 20 min (la cita de «onboarding» es para alumnos que ya compraron).
+export const BOOKING_URL = "https://calendly.com/tecnoiglesianetwork/asesoria-iglesia-digital";
 
 // Checkout de Hotmart (redirect a pantalla completa: checkoutMode=10).
 // El pago se procesa en Hotmart; el botón solo lleva al comprador allá.

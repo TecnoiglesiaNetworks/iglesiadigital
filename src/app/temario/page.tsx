@@ -9,19 +9,19 @@ import { TemarioTimeline } from "@/components/temario/TemarioTimeline";
 export const metadata: Metadata = {
   title: "Temario del Programa",
   description:
-    "Temario de Iglesia Digital: 16 semanas paso a paso para hacer crecer tu iglesia en internet. Fundamentos, sitio web y servicio en línea, tráfico y Google Ad Grant, embudo espiritual, lanzamiento y seguimiento. Modalidad híbrida con acompañamiento en vivo por Zoom.",
+    "Temario de Iglesia Digital: 4 módulos paso a paso para hacer crecer tu iglesia en internet. Fundamentos, sitio web y servicio en línea, tráfico y Google Ad Grant, embudo espiritual, lanzamiento y seguimiento. Modalidad híbrida con acompañamiento en vivo por Zoom.",
   alternates: { canonical: "/temario" },
   openGraph: {
     type: "article",
     url: "/temario",
     title: "Temario del Programa · Iglesia Digital",
     description:
-      "16 semanas paso a paso para hacer crecer tu iglesia en internet y redes: sitio web, Google Ad Grant, embudo espiritual y seguimiento.",
+      "4 módulos paso a paso para hacer crecer tu iglesia en internet y redes: sitio web, Google Ad Grant, embudo espiritual y seguimiento.",
   },
 };
 
 const meta = [
-  ["Duración", "4 meses · 16 semanas"],
+  ["Duración", "4 módulos a tu ritmo · acceso por 1 año"],
   ["Modalidad", "Híbrida: grabado + Zoom en vivo"],
   ["Plataforma", "Acceso 24/7 (LMS)"],
 ];
@@ -52,7 +52,7 @@ export default function Temario() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="mx-auto mt-5 max-w-[560px] text-[18px] text-muted">
-              Una formación de 16 semanas que lleva a tu iglesia de la idea a un sistema digital
+              Una formación en 4 módulos que lleva a tu iglesia de la idea a un sistema digital
               funcionando, con acompañamiento en vivo en cada paso.
             </p>
           </Reveal>
@@ -91,7 +91,7 @@ export default function Temario() {
             ¿Listo para transformar tu iglesia?
           </h2>
           <p className="mx-auto my-5 max-w-[480px] text-[18px] text-muted">
-            Empieza con un diagnóstico gratuito y descubre por dónde comenzar tu camino en las 16 semanas.
+            Empieza con un diagnóstico gratuito y descubre por dónde comenzar tu camino en el programa.
           </p>
           <div className="flex flex-wrap justify-center gap-3.5">
             <Button href="/diagnostico" variant="accent" size="lg">

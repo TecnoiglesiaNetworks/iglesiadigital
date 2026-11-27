@@ -63,7 +63,7 @@ export async function POST(req: Request) {
   // para que llegue siempre a este correo.
   const notify = "pedro@tecnoiglesia.com";
   // Botón "Agendar mi asesoría gratuita" del reporte → agenda de Zoom (Calendly).
-  const bookingUrl = "https://calendly.com/tecnoiglesianetwork/onboarding-curso-ede";
+  const bookingUrl = "https://calendly.com/tecnoiglesianetwork/asesoria-iglesia-digital"; // asesoría gratuita (la de onboarding es para alumnos)
   // Botón secundario → oferta directa (con los datos del lead para ligar el pago).
   const base = process.env.PUBLIC_BASE_URL || "https://iglesiadigital.net";
   const offerParams = new URLSearchParams({ email: email.trim().toLowerCase() });
