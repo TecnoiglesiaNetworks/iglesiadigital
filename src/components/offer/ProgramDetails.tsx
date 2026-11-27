@@ -47,7 +47,7 @@ export function ProgramDetails({ className = "" }: { className?: string }) {
           href="#checkout"
           className="inline-block rounded-full bg-accent px-6 py-3 font-display text-[15px] font-extrabold uppercase tracking-wide text-white shadow-[0_12px_30px_-10px_rgba(255,80,1,0.6)] transition hover:brightness-110"
         >
-          ¡Adquiérelo ahora! · Oferta limitada
+          Ver precio e inscribirme
         </a>
         <div className="mt-1.5 flex animate-bounce items-center justify-center gap-1 text-accent">
           {[0, 1, 2].map((i) => (
