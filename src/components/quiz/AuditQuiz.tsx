@@ -8,7 +8,7 @@ import { Combobox, type ComboOption } from "./Combobox";
 import { loadCountries, type CountryOpt } from "./geo";
 import { HotmartCheckout } from "@/components/offer/HotmartCheckout";
 import { ProgramDetails } from "@/components/offer/ProgramDetails";
-import { OFFER_PRODUCT, OFFER_PRICE_DISPLAY, OFFER_PRICE_NOTE, OFFER_PRICE_INTL } from "@/components/offer/config";
+import { OFFER_PRODUCT, OFFER_PRICE_DISPLAY, OFFER_PRICE_BEFORE, OFFER_PRICE_NOTE, OFFER_PRICE_INTL } from "@/components/offer/config";
 import { cn } from "@/lib/utils";
 
 type Screen = "intro" | "quiz" | "gate" | "results";
@@ -390,7 +390,10 @@ export function AuditQuiz() {
                   <h3 className="mt-2 font-display text-[clamp(21px,3vw,25px)] font-bold">
                     Lleva el {OFFER_PRODUCT} hoy
                   </h3>
-                  <div className="mt-4 whitespace-nowrap font-display text-[clamp(34px,8vw,44px)] font-extrabold leading-none text-white">
+                  <div className="mt-4 text-[15px] text-white/70">
+                    Antes <span className="font-semibold text-red-400 line-through">{OFFER_PRICE_BEFORE}</span>
+                  </div>
+                  <div className="mt-1 whitespace-nowrap font-display text-[clamp(34px,8vw,44px)] font-extrabold leading-none text-white">
                     {OFFER_PRICE_DISPLAY}
                   </div>
                   <div className="mx-auto mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-good/15 px-3.5 py-1 text-[13.5px] font-bold text-white">
